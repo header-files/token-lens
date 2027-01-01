@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="name">
+  <title id="name">TokenLens</title>
+  <defs>
+    <linearGradient id="tile" x1="8" y1="0" x2="55" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#609dff"/>
+      <stop offset=".52" stop-color="#3469f4"/>
+      <stop offset="1" stop-color="#2343c9"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="14" y1="11" x2="45" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1640b3"/>
+      <stop offset="1" stop-color="#478cff"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="63" height="63" rx="17" fill="url(#tile)" stroke="#83b2ff"/>
+  <path d="m42 42 10 10" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="28.5" cy="28.5" r="18.5" fill="url(#glass)" stroke="#fff" stroke-width="5"/>
+  <path d="m18 25 10.5-5.6L39 25l-10.5 5.6Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="m19 32.3 9.5 5.1 9.5-5.1" fill="none" stroke="#75f3f4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,129 @@
+.preferences {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 3px;
+  border: 1px solid var(--control-border);
+  padding: 2px;
+  border-radius: 10px;
+  background: var(--surface);
+}
+.preferences .icon {
+  color: var(--ink);
+}
+.preferences .icon:hover {
+  background: var(--hover);
+  color: var(--blue);
+}
+.preferences .language {
+  font-size: 12px;
+  font-weight: 600;
+  width: 36px;
+  color: var(--link-text, #2b60d3);
+  background: var(--selected, #edf3ff);
+}
+.top {
+  flex-wrap: wrap;
+}
+.top > .row {
+  gap: 6px;
+}
+.top h1 {
+  margin-right: 4px;
+}
+.top .actions {
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+.dialog-in header > .icon,
+.top > .row > .icon {
+  flex: none;
+}
+:lang(en).trendfoot {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+html[lang='en'] .btn.blue span {
+  margin-left: -4px;
+}
+html[lang='en'] .segments button {
+  height: auto;
+  min-height: 25px;
+  line-height: 1.25;
+}
+html[lang='en'] .cardhead {
+  flex-wrap: wrap;
+}
+html[lang='en'] .td-tabs button {
+  white-space: normal;
+  line-height: 1.4;
+}
+html[lang='en'] .td-tabs {
+  align-items: stretch;
+}
+html[lang='en'] .metric-presets {
+  flex-wrap: wrap;
+}
+@media (max-width: 810px) {
+  .top > .row,
+  .top .actions {
+    width: 100%;
+  }
+  .top .refresh,
+  .top .btn.blue {
+    margin-left: auto;
+  }
+  .top {
+    row-gap: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .dialog-in header,
+  .top > .row {
+    gap: 4px;
+  }
+  .top h1 {
+    font-size: 19px;
+  }
+  .dialog-in header h2 {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+  html[lang='en'] .paneltitle {
+    flex-wrap: wrap;
+  }
+  html[lang='en'] .td-usage span {
+    font-size: 12px;
+  }
+  html[lang='en'] .metric-bar {
+    flex-wrap: wrap;
+  }
+  html[lang='en'] .kpi > div {
+    gap: 6px;
+  }
+  html[lang='en'] .top .actions .btn {
+    padding-inline: 8px;
+    gap: 5px;
+  }
+  html[lang='en'] .trendfoot {
+    justify-content: flex-start;
+    column-gap: 12px;
+  }
+}
+@media (max-width: 380px) {
+  .dialog-in header {
+    padding-inline: 9px;
+  }
+  .top h1 {
+    font-size: 17px;
+  }
+  .top > .row {
+    gap: 2px;
+  }
+  .top > .row > .icon {
+    width: 26px;
+  }
+  html[lang='en'] .top .actions .btn svg:first-child {
+    display: none;
+  }
+}

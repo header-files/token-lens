@@ -1,0 +1,30 @@
+{
+  "name": "tokenlens",
+  "private": true,
+  "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit -p frontend && vite build frontend --outDir ../dist --emptyOutDir",
+    "start": "python3 -m backend.server",
+    "test": "npm run test:frontend && npm run test:backend",
+    "test:frontend": "node --experimental-strip-types --test tests/frontend/*.test.ts",
+    "test:backend": "python3 -m unittest discover -s tests/backend -t .",
+    "test:browser": "python3 -m tests.run_browser"
+  },
+  "dependencies": {
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

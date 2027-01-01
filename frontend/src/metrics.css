@@ -1,0 +1,93 @@
+.metric-bar,
+.metric-presets,
+.metric-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.metric-bar {
+  justify-content: space-between;
+  padding: 0 20px 12px;
+  color: var(--dim, #75839a);
+  font-size: 12px;
+}
+.sheet .metric-bar {
+  padding-inline: 0;
+}
+.metric-bar .btn {
+  height: 30px;
+  color: var(--link-text, #315fbd);
+  font-size: 12px;
+  padding-inline: 10px;
+}
+.metric-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin: 15px 0;
+}
+.metric-options label {
+  padding: 7px 8px;
+  cursor: pointer;
+  font-size: 13px;
+  border: 1px solid var(--separator, #e6ebf4);
+  border-radius: 7px;
+}
+.metric-options label:has(input:checked) {
+  background: var(--selected, #f2f6ff);
+  border-color: var(--hover-border, #d8e4ff);
+  color: var(--link-text, #2458b9);
+}
+.metric-options input {
+  accent-color: var(--link-text, #396ff4);
+}
+html[data-theme='dark'] .metric-options label:is(:hover, :focus-within) {
+  border-color: var(--blue);
+}
+.metric-options small {
+  margin-left: auto;
+  font-size: 10px;
+}
+.metric-presets button {
+  color: var(--blue);
+  font-size: 13px;
+  padding: 4px;
+}
+.metrics :is(td, th):first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  box-shadow: 1px 0 0 var(--separator, #e9eef6);
+}
+.metrics td:first-child {
+  background: var(--surface);
+}
+.metrics tr:hover td:first-child {
+  background: var(--hover);
+}
+.metrics .scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb, #c6d3e8) var(--scroll-track, #f5f8fd);
+}
+.sheet-body .metrics .scroll :is(td, th) {
+  padding-inline: 9px;
+}
+.metrics .token {
+  min-width: unset;
+}
+.metrics .modal .actions {
+  justify-content: flex-end;
+}
+@media (max-width: 450px) {
+  .metric-hint {
+    display: none;
+  }
+  .metric-options label {
+    font-size: 12px;
+    padding: 7px 3px;
+    gap: 4px;
+  }
+  .metric-options small {
+    display: none;
+  }
+}
